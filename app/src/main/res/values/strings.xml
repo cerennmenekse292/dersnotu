@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Ders Notlarım</string>
+
+    <!-- Ana ekran -->
+    <string name="baslik_dersler">Derslerim</string>
+    <string name="bos_liste">Henüz ders eklenmedi</string>
+    <string name="buton_ders_ekle">Ders ekle</string>
+    <string name="buton_ozet">Özet</string>
+
+    <!-- Ekleme / düzenleme -->
+    <string name="baslik_ders_ekle">Ders ekle</string>
+    <string name="baslik_ders_duzenle">Dersi düzenle</string>
+    <string name="hint_ders_adi">Ders adı</string>
+    <string name="hint_kredi">Kredi</string>
+    <string name="hint_donem">Dönem (örn. 2026-Güz)</string>
+    <string name="etiket_harf_notu">Harf notu</string>
+    <string name="buton_kaydet">Kaydet</string>
+    <string name="buton_hoca_sec">Rehberden hoca seç</string>
+
+    <!-- Hata ve geri bildirim -->
+    <string name="hata_ad_bos">Ders adı boş olamaz</string>
+    <string name="hata_kredi_bos">Kredi girin</string>
+    <string name="hata_kredi_gecersiz">Kredi 1 ile 30 arasında olmalı</string>
+    <string name="hata_harf_gecersiz">Geçerli bir harf notu seçin</string>
+    <string name="mesaj_kaydedildi">Ders kaydedildi</string>
+    <string name="mesaj_silindi">Ders silindi</string>
+    <string name="mesaj_kayit_hatasi">Kayıt sırasında hata oluştu</string>
+
+    <!-- Silme onayı -->
+    <string name="silme_baslik">Dersi sil</string>
+    <string name="silme_mesaj">%1$s silinsin mi?</string>
+    <string name="evet">Evet</string>
+    <string name="hayir">Hayır</string>
+
+    <!-- Liste satırı -->
+    <string name="satir_kredi">%1$d kredi</string>
+
+    <!-- Özet ekranı -->
+    <string name="baslik_ozet">Özet</string>
+    <string name="ortalama_etiket">Genel ortalama: %1$.2f</string>
+    <string name="toplam_kredi">Toplam kredi: %1$d</string>
+    <string name="buton_katsayi_cek">Katsayı tablosunu güncelle</string>
+    <string name="ag_hata">Katsayılar alınamadı, internet bağlantınızı kontrol edin</string>
+    <string name="ag_basarili">Katsayılar güncellendi</string>
+
+    <!-- Ayarlar -->
+    <string name="ayar_siralama">Sıralama</string>
+    <string name="siralama_ad">Ada göre</string>
+    <string name="siralama_harf">Harf notuna göre</string>
+
+    <!-- İzin -->
+    <string name="izin_reddedildi">Rehber izni verilmedi, hoca adını elle yazabilirsiniz</string>
+</resources>
