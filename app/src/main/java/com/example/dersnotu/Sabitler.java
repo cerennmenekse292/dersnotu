@@ -26,6 +26,7 @@ public final class Sabitler {
     public static final String[] HARF_NOTLARI =
             {"AA", "BA", "BB", "CB", "CC", "DC", "DD", "FD", "FF"};
 
-    // Ağ (kendi GitHub raw bağlantını sonra yazacaksın)
-    public static final String KATSAYI_URL = "https://raw.githubusercontent.com/cerennmenekse292/dersnotu/main/katsayilar.json";
+    // Ağ: katsayılar bu repodaki katsayilar.json dosyasından çekilir
+    public static final String KATSAYI_URL =
+            "https://raw.githubusercontent.com/cerennmenekse292/dersnotu/main/katsayilar.json";
 }
